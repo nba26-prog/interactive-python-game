@@ -1,2 +1,2 @@
 # interactive-python-game
-Workshop 6 Python Basics : Interactive Pyhton Game
+Workshop 6 Python Basics : Interactive Python Game
